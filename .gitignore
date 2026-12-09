@@ -1,32 +1,23 @@
 # Python
 __pycache__/
-*.py[cod]
-.pytest_cache/
-venv/
+*.pyc
 .venv/
-*.egg-info/
+.pytest_cache/
+.hypothesis/
 
-# Spark
-derby.log
-metastore_db/
-spark-warehouse/
-
-# Dataset em escala (GB): gerado localmente, nao versionar
-aws-lab/data/
-
-# Terraform e credenciais (nunca versionar)
-.terraform/
-.terraform.lock.hcl
-*.tfstate
-*.tfstate.*
-*.tfplan
-*.tfvars
-!*.tfvars.example
+# Segredos
 .env
 .env.*
-.aws/
-credentials
-*.pem
-*.key
 
-.DS_Store
+# Saídas e dados gerados localmente
+/saida/
+/aws-lab/data/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
